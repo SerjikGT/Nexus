@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus — современный мессенджер</title>
+    <meta name="description" content="Nexus — мессенджер для чатов, серверов и голосовой связи с понятной установкой на Windows." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb--a" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb--b" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-row">
+        <div class="brand">
+          <span class="brand-mark">N</span>
+          <span class="brand-name">Nexus</span>
+        </div>
+        <nav class="tabs-nav" aria-label="Разделы сайта">
+          <button class="tab-btn is-active" data-tab="overview" type="button">Обзор</button>
+          <button class="tab-btn" data-tab="features" type="button">Возможности</button>
+          <button class="tab-btn" data-tab="download" type="button">Скачать</button>
+          <button class="tab-btn" data-tab="guide" type="button">Как запустить</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="tab-panel is-active" id="tab-overview" data-panel="overview">
+        <div class="hero">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Мессенджер нового уровня</p>
+            <h1>Общайтесь в <span class="gradient-text">Nexus</span> быстро и удобно.</h1>
+            <p class="hero-text">Nexus объединяет личные сообщения, серверы, каналы и голосовое общение в одном приложении. Цель проекта — дать простой и понятный инструмент для команды, друзей и сообществ.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" data-jump="download" type="button">Перейти к скачиванию</button>
+              <button class="btn btn-ghost" data-jump="guide" type="button">Как установить и запустить</button>
+            </div>
+          </div>
+          <div class="hero-visual reveal delay-1" aria-hidden="true">
+            <div class="mockup">
+              <div class="mockup-top"><span></span><span></span><span></span></div>
+              <div class="mockup-body">
+                <div class="mock-line w70"></div>
+                <div class="mock-line w90"></div>
+                <div class="chat-bubble">Добро пожаловать в Nexus 👋</div>
+                <div class="chat-bubble mine">Скачиваю установщик и настраиваю вход.</div>
+                <div class="mock-line w80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-grid reveal delay-2">
+          <article class="info-card">
+            <h3>Зачем Nexus</h3>
+            <p>Чтобы общение было в одном месте: текст, группы, серверы и голос без лишней сложности.</p>
+          </article>
+          <article class="info-card">
+            <h3>Кому подходит</h3>
+            <p>Друзьям, небольшим командам, учебным группам и сообществам, которым нужен понятный мессенджер.</p>
+          </article>
+          <article class="info-card">
+            <h3>Где запускать</h3>
+            <p>Сейчас основная готовая сборка — для Windows. Установщик скачивается с этой страницы кнопкой ниже.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-features" data-panel="features">
+        <div class="section-head reveal">
+          <p class="eyebrow">Возможности</p>
+          <h2>Что уже есть в Nexus</h2>
+          <p class="section-sub">Функции собраны так, чтобы вы могли быстро начать общение и не тратить время на настройку.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal"><h3>Личные и групповые чаты</h3><p>Быстрый обмен сообщениями, удобная история и понятная структура диалогов.</p></article>
+          <article class="card reveal delay-1"><h3>Серверы и каналы</h3><p>Разделяйте темы по каналам, чтобы обсуждения не смешивались.</p></article>
+          <article class="card reveal delay-2"><h3>Голосовые комнаты</h3><p>Подключайтесь к голосу для созвонов, учебы или совместной работы.</p></article>
+          <article class="card reveal"><h3>Аккаунт и безопасность</h3><p>Вход по аккаунту, обновление сессии и серверная проверка данных.</p></article>
+          <article class="card reveal delay-1"><h3>Уведомления в реальном времени</h3><p>Сообщения приходят оперативно благодаря сетевому обмену в реальном времени.</p></article>
+          <article class="card reveal delay-2"><h3>Рост проекта</h3><p>Архитектура позволяет дальше добавлять новые функции без перестройки с нуля.</p></article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-download" data-panel="download">
+        <div class="download-card reveal">
+          <p class="eyebrow">Скачать</p>
+          <h2>Скачать Nexus для Windows</h2>
+          <p>Нажмите кнопку ниже, чтобы скачать установщик <strong>Nexus_0.1.0_x64-setup.exe</strong>.</p>
+          <div class="download-actions">
+            <a class="btn btn-primary" href="./downloads/Nexus_0.1.0_x64-setup.exe" download>Скачать .exe (Windows x64)</a>
+          </div>
+          <div class="note-box">
+            <h3>Что делать после скачивания</h3>
+            <ol>
+              <li>Откройте скачанный файл <code>.exe</code>.</li>
+              <li>Если Windows SmartScreen покажет предупреждение: нажмите <strong>«Подробнее»</strong> → <strong>«Выполнить в любом случае»</strong>.</li>
+              <li>Завершите установку и запустите Nexus.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-guide" data-panel="guide">
+        <div class="section-head reveal">
+          <p class="eyebrow">Инструкция</p>
+          <h2>Где, как и что запускать</h2>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card reveal">
+            <h3>1) Для обычного пользователя (рекомендуется)</h3>
+            <p><strong>Где:</strong> на этой странице во вкладке «Скачать».</p>
+            <p><strong>Что делать:</strong> скачайте <code>Nexus_0.1.0_x64-setup.exe</code> и установите его.</p>
+            <p><strong>Зачем:</strong> это готовый вариант, не нужно устанавливать разработческие инструменты.</p>
+          </article>
+          <article class="guide-card reveal delay-1">
+            <h3>2) Первый запуск приложения</h3>
+            <p><strong>Где:</strong> после установки откройте Nexus из меню «Пуск».</p>
+            <p><strong>Что делать:</strong> создайте аккаунт или войдите, затем выберите чат/сервер.</p>
+            <p><strong>Зачем:</strong> чтобы синхронизировать сообщения и получить доступ к функциям аккаунта.</p>
+          </article>
+          <article class="guide-card reveal delay-2">
+            <h3>3) Если вы разработчик и собираете сами</h3>
+            <p><strong>Где запускать команды:</strong> в папке проекта <code>D:\projects\volna</code>.</p>
+            <p><strong>Что запускать:</strong></p>
+            <pre><code>cd frontend
+npm install
+npm run build
+cd ..\src-tauri
+cargo tauri build</code></pre>
+            <p><strong>Зачем:</strong> чтобы собрать свежий установщик под ваши настройки (например, адрес API через <code>VITE_API_URL</code>).</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>© 2026 Nexus. Сайт-представительство проекта.</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
